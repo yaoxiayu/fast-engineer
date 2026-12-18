@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fast Engineer · 高效开发"
+  short_description: "自主定位和修复问题，精简冗余判断，按改动风险验证结果"
+  default_prompt: "用 $fast-engineer 完成当前开发任务，沿用项目约定，直接处理常规技术选择，验证后简要汇报。"
